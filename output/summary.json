@@ -1,0 +1,19 @@
+{
+  "input": "data/sample_football.mp4",
+  "model": "models/yolov8n.onnx",
+  "confidence_threshold": 0.35,
+  "frames_processed": 469,
+  "fps_source": 25.0,
+  "resolution": [
+    1280,
+    720
+  ],
+  "processing_seconds": 114.4,
+  "processing_fps": 4.1,
+  "mean_players_per_frame": 20.57,
+  "max_players_in_frame": 22,
+  "total_tracks_created": 31,
+  "tracks_lasting_at_least_1s": 26,
+  "annotated_video": "output/annotated.mp4",
+  "note": "Speeds are image-plane pixels/second, not calibrated metres/second."
+}
